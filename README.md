@@ -42,7 +42,7 @@ Studente ITS in Reti e Cybersecurity con esperienza pratica su ambienti Linux/Pr
 
 | Percorso di Studi | Istituto / Ente | Periodo | Avanzamento | Esito / Stato |
 | :--- | :--- | :--- | :--- | :--- |
-| **ITS Sicurezza delle Reti e dei Sistemi** | Accademia Nautica dell'Adriatico (Trieste) | Nov 2026 – Lug 2028 | `░░░░░░░░░░` 3% | In corso |
+| **ITS Sicurezza delle Reti e dei Sistemi** | Accademia Nautica dell'Adriatico (Trieste) | Nov 2026 – Lug 2028 | `░░░░░░░░░░` 4% | In corso |
 | **Diploma in Telecomunicazioni** | I.T.S. Alessandro Volta (Trieste) | 2020 – 2025 | `██████████` 100% | **90/100** |
 
 #### Certificazioni & Corsi Specialistici
