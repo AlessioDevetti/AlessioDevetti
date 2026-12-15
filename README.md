@@ -49,8 +49,12 @@ Studente ITS in Reti e Cybersecurity con esperienza pratica su ambienti Linux/Pr
 
 | Certificazione / Corso | Ente | Stato | Focus Tecnico |
 | :--- | :--- | :--- | :--- |
-| **IPv6 Certification** | Hurricane Electric (HE) | 🟡 In corso (livello Enthusiast)| Connettività IPv6 nativa, DNS AAAA/PTR, routing e server SMTP/web su IPv6 |
+| **IPv6 Certification** | Hurricane Electric (HE) | 🟢 Completata (livello Sage) | Connettività IPv6 nativa, DNS AAAA/PTR, routing e server SMTP/web su IPv6 |
 | **IPv6 Fundamentals / Advanced** | RIPE NCC Academy | 🔵 In programma | Piano di indirizzamento RIR, BGP su IPv6, policy di assegnazione e transizione |
+
+<p align="left">
+  <img src="https://ipv6.he.net/certification/create_badge.php?pass_name=UgoUghetto&amp;badge=1" width="128" height="128" alt="IPv6 Certification Badge for UgoUghetto">
+</p>
 
 ---
   ## Server posta
