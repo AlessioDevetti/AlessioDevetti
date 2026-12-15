@@ -47,23 +47,28 @@ Studente ITS in Reti e Cybersecurity con esperienza pratica su ambienti Linux/Pr
 
 #### Certificazioni & Corsi Specialistici
 
+##### In corso & In programma
+
 | Certificazione / Corso | Ente | Stato | Focus Tecnico |
 | :--- | :--- | :--- | :--- |
-| **IPv6 Certification** | Hurricane Electric (HE) | 🟢 Completata (livello Sage) | Connettività IPv6 nativa, DNS AAAA/PTR, routing e server SMTP/web su IPv6 |
 | **IPv6 Fundamentals / Advanced** | RIPE NCC Academy | 🔵 In programma | Piano di indirizzamento RIR, BGP su IPv6, policy di assegnazione e transizione |
 
-<p align="left">
-  <img src="https://ipv6.he.net/certification/create_badge.php?pass_name=UgoUghetto&amp;badge=1" width="128" height="128" alt="IPv6 Certification Badge for UgoUghetto">
-</p>
+##### Completate
+
+| Certificazione / Corso | Ente | Stato | Focus Tecnico | Badge |
+| :--- | :--- | :--- | :--- | :--- |
+| **IPv6 Certification** | Hurricane Electric (HE) | 🟢 Completata (livello Sage) | Connettività IPv6 nativa, DNS AAAA/PTR, routing e server SMTP/web su IPv6 | [![Visualizza Badge](https://img.shields.io/badge/HE_IPv6-Vedi_Badge-2ea44f?style=for-the-badge)](https://ipv6.he.net/certification/create_badge.php?pass_name=UgoUghetto&badge=1) |
 
 ---
-  ## Server posta
+
+## Server posta
 
 Se state leggendo fino a qui ho colto in qualche modo il vostro interesse e mi fa piacere, per scoprire tutta la documentazione del mio Homelab e l'infrastruttura di rete con tutti i commit e le decisioni prese scrivetemi pure una mail alla casella <a href="mailto:alessio.devetti.allievi@accademianautica.com">alessio.devetti.allievi@accademianautica.com</a> così da potervi aggiungere alla repo privata.
 
 Server di posta in lavorazione, l'obiettivo sarebbe di avere un server di posta raggiungibile sia da ipv4 che da ipv6.
 
 ---
+
 
 ### Stack Tecnologico
 
