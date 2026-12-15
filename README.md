@@ -32,7 +32,7 @@ Studente ITS in Reti e Cybersecurity con esperienza pratica su Linux, Proxmox e 
 | Progetto | Ambito | Descrizione |
 | :--- | :--- | :--- |
 | **Architettura Dual-Stack & Multi-Site VPN** | Networking / Security | Rete domestica con OPNsense, IPv6 SLAAC/DHCPv6-PD, firewall granulari e VPN WireGuard. |
-| **Nodo Floodfill I2P** | Overlay Networks | Router `i2pd` ad alta banda su Pi5 dedicato, ottimizzato per il routing cifrato I2P. |
+| **Nodo Floodfill i2pd** | Overlay Networks | VM dedicata su **Proxmox VE** con VLAN dedicata, esposta solo su IPv6 e ottimizzata per il routing cifrato I2P. |
 | **Diagnostica Topologia di Rete** | Network Analysis | Analisi attiva/passiva, tracciamento Dual-Stack e audit porte esposte LAN/WAN. |
 
 ---
