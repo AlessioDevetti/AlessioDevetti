@@ -11,6 +11,7 @@ permissions:
 jobs:
   update-progress:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -20,12 +21,20 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Verify progress block (dry-run)
+        run: python3 scripts/update_progress.py --dry-run
+
       - name: Run progress update script
-        run: python scripts/update_progress.py
+        run: python3 scripts/update_progress.py
 
       - name: Commit and push if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add README.md
-          git diff --staged --quiet || (git commit -m "chore: update ITS progress bar" && git push)
+          if git diff --quiet && git diff --staged --quiet; then
+            echo "Nessuna modifica da committare."
+            exit 0
+          fi
+          git commit -m "chore: update ITS progress bar [skip ci]"
+          git push
